@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.streamlit/
+chroma_langchain_db/
+.DS_Store
+*.sqlite3
