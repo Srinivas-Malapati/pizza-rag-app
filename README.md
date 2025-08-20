@@ -18,7 +18,6 @@ Answers are grounded in real reviews stored in a vector database.
   <img src="assets/screenshot.png" alt="App Screenshot" width="700"/>
 </p>
 
-*(replace `assets/screenshot.png` with your actual screenshot path — you can drop a screenshot into an `assets/` folder in your repo)*
 
 ---
 
